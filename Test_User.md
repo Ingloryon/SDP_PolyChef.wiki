@@ -1,5 +1,5 @@
 username:
-polychef.TestUser@gmail.com
+TestUser.polychef@gmail.com
 
 password:
 polychef123
